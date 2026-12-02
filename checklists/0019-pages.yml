@@ -3,6 +3,9 @@ title: Pages
 extends: _defaults.yml
 applies_to:
 - 'app/Domains/**/Panel/Pages/**'
+- 'app/**/Pages/**'
+- 'routes/web.php'
+- 'app/Providers/AppServiceProvider.php'
 rules:
 - name: compose-via-getcomponents
   severity: error
