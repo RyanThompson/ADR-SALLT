@@ -78,5 +78,4 @@ public function boot(): void
 - `abort(404)` after `find()` where `findOrFail()` exists.
 - `PanelPage` for a standalone page, or a standalone page routed through a resource's `getPages()`.
 
-
 Checklist: [`checklists/0019-pages.yml`](../checklists/0019-pages.yml)
