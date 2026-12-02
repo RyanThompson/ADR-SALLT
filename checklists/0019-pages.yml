@@ -6,7 +6,7 @@ applies_to:
 rules:
 - name: compose-via-getcomponents
   severity: error
-  check: 'Pages extend the Streams UI panel page and compose through `getComponents()`.'
+  check: 'Panel pages extend the Streams UI panel page and compose through `getComponents()`.'
 - name: no-logic-in-pages
   severity: error
   check: 'Pages hold no mutation, validation or query logic beyond loading their own entry.'
@@ -18,7 +18,10 @@ rules:
   check: 'Tenant comes from `UI::getTenant()`. Never re-resolve it from `auth()` or by re-fetching.'
 - name: routed-by-resource
   severity: error
-  check: 'Pages are routed only through their resource''s `getPages()`.'
+  check: 'Panel pages are routed only through their resource''s `getPages()`.'
+- name: standalone-extends-basicpage
+  severity: error
+  check: 'Auth and standalone pages extend the app''s `BasicPage`, are routed in `routes/web.php`, and are registered in the app provider''s `$components` array.'
 - name: tab-state-in-data
   severity: warning
   check: 'Resource tabs set `$data[''active_navigation'']` in `boot()`; items use `isActiveWhen()`.'
