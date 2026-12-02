@@ -48,7 +48,7 @@ final class Login extends BasicPage
     public function getComponents(): array
     {
         return [
-            LoginHeading::make(__('auth.login.heading'))->priority('h1'),
+            Heading::make(__('auth.login.heading'))->priority('h1'),
             LoginFormCard::for($this),
         ];
     }
